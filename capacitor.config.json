@@ -1,0 +1,6 @@
+{
+  "appId": "com.kamplio.app",
+  "appName": "Kamplio",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}
